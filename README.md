@@ -27,7 +27,9 @@ I'm a **Software Engineer** and **Full Stack Developer** with **3.5+ years of pr
 
 I bridge pixel-perfect frontends with scalable backends, from React / Next.js interfaces to Node.js and Laravel APIs on MySQL and PostgreSQL, and I ship to web, mobile (React Native) and desktop (Electron).
 
-When I'm not shipping client work, I maintain **open-source starter templates** so every new project starts production-ready: auth, security headers, testing, Docker and CI included.
+Beyond my professional work, I'm actively involved in building client projects, developing open-source projects, creating reusable development templates, and experimenting with new technologies and product ideas. I enjoy turning ideas into practical solutions, contributing to the developer community, and building tools that solve real-world problems.
+
+My focus is on writing clean, maintainable code and delivering reliable, scalable applications from initial architecture and development to deployment and beyond.
 
 <br clear="right" />
 
